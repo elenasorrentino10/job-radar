@@ -2,9 +2,9 @@
 
 **Every morning it reads public remote-job boards, drops what doesn't fit your profile, scores the rest 0–100 and sends you a short digest. You write the profile; every point in the score can be explained.**
 
-![status: v0.1 under review](https://img.shields.io/badge/status-v0.1%20under%20review-yellow) [![ci](https://github.com/elenasorrentino10/job-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/elenasorrentino10/job-radar/actions/workflows/ci.yml) ![n8n](https://img.shields.io/badge/n8n-self--hosted-EA4B71) ![Python](https://img.shields.io/badge/Python-3.12-blue) ![data](https://img.shields.io/badge/demo%20data-made%20up-purple)
+![version: v0.1](https://img.shields.io/badge/version-v0.1-blue) [![ci](https://github.com/elenasorrentino10/job-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/elenasorrentino10/job-radar/actions/workflows/ci.yml) ![n8n](https://img.shields.io/badge/n8n-self--hosted-EA4B71) ![Python](https://img.shields.io/badge/Python-3.12-blue) ![data](https://img.shields.io/badge/demo%20data-made%20up-purple)
 
-> **Status: v0.1, under review.** It works end to end and is tested, and I'm still reviewing it before calling v0.1 done.
+> **Status: v0.1.** Complete and tested for this version. Limits and next steps are listed below.
 
 ![The daily workflow in n8n after a run](docs/img/n8n-daily-radar.png)
 
@@ -122,10 +122,18 @@ Same layout in both repos: `workflows/` holds the n8n JSON templates, `src/` the
 ## Limits
 
 - **Two sources, remote jobs only.** LinkedIn and most company career pages don't offer an open feed, and scraping them breaks their terms.
-- **Keyword rules, no LLM.** "Python" in "no Python needed" still counts as a match. An optional LLM second opinion is planned for v0.2, run only on the few postings that pass the rules.
+- **Keyword rules, no LLM.** "Python" in "no Python needed" still counts as a match.
 - **Salary is read as written.** No currency conversion, and hourly or monthly figures are ignored.
 - **No application tracking.** The digest helps you choose; where you applied stays with you.
 - **Local use.** radar-core has no login. Don't expose ports 8000 or 5678 to the internet.
+
+## Next
+
+v0.1 stays small on purpose: six criteria that can be read straight from a posting. Ideas for later, none of them built yet:
+
+- **Your own criteria, read by an LLM.** Things like time off, flexibility or career growth are rarely stated in a fixed way, so keywords miss them. An LLM would read only the postings that already passed the rules and fill the criteria you define, quoting the sentence it relied on. When a posting doesn't say, it answers "unknown" instead of guessing. The rule-based score stays as it is, and the LLM's view is shown next to it.
+- **Company context, with sources.** An optional step could look up public information about the company and show it with links, as context rather than as part of the score.
+- **More sources** that offer an open API or feed.
 
 ## License
 
