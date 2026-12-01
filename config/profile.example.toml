@@ -1,0 +1,60 @@
+# job-radar profile. This one is an EXAMPLE, not a real person:
+# a junior-to-mid automation / data engineer who wants remote work from Europe.
+# Copy it to config/profile.toml, edit it, and point JOB_RADAR_PROFILE at it.
+# config/profile.toml is git-ignored, so your own criteria never end up in a commit.
+
+name = "Example: remote automation & data engineer (Europe)"
+
+[titles]
+# A posting must have at least one of these words in its title.
+include = ["engineer", "developer", "analyst", "automation", "integration", "solutions"]
+# Titles that fit best get the full "title" points; other included titles get partial points.
+preferred = ["automation engineer", "integration engineer", "solutions engineer", "data engineer", "forward deployed"]
+# Any of these in the title drops the posting.
+exclude = ["principal", "staff", "head of", "director", "vp ", "intern"]
+
+[skills]
+# Skill -> weight. Matched in title, description and tags (whole words, plurals too, case-insensitive).
+weights = { python = 3, sql = 2, api = 2, "rest" = 1, "workflow automation" = 3, n8n = 3, zapier = 1, etl = 2, docker = 1, "data pipelines" = 2, llm = 2, "customer-facing" = 2 }
+# Matched weight at which the skills criterion is full. Lower = easier to reach.
+target = 8
+
+[text]
+# Any of these phrases anywhere in the posting drops it.
+exclude = ["commission only", "unpaid", "must be located in the us", "us citizens only", "security clearance"]
+
+[location]
+# Location strings that work for this profile (Remotive's "candidate_required_location", WWR's region).
+accept = ["worldwide", "anywhere", "europe", "emea", "eu", "cet", "uk", "italy", "germany", "france", "spain"]
+# Location strings that rule the posting out.
+reject = ["usa only", "us only", "united states only", "north america only", "canada only", "latam only", "apac only"]
+# Points (0-1) when a posting says nothing about location.
+unknown = 0.5
+
+[seniority]
+# Postings that ask for more years than this are dropped ("6+ years", "at least 7 years").
+max_years = 5
+# Points (0-1) when the posting gives no number of years.
+unknown = 0.8
+
+[salary]
+# Yearly minimum, any currency the posting uses (no conversion in v0.1). 0 = ignore salary.
+min_yearly = 40000
+unknown = 0.5
+
+[freshness]
+# Postings older than this many days get 0 freshness points.
+max_age_days = 30
+
+[weights]
+# How much each criterion counts. They don't need to add up to 100: the score is normalised.
+skills = 40
+title = 20
+location = 15
+seniority = 10
+salary = 5
+freshness = 10
+
+[digest]
+min_score = 55   # postings below this score are kept out of the digest
+max_items = 15   # the digest is meant to be read in two minutes

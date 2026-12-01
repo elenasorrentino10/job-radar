@@ -1,0 +1,200 @@
+[
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900001,
+      "url": "https://example.com/remotive/1",
+      "title": "Workflow Automation Engineer",
+      "company_name": "Northwind Logistics",
+      "category": "Software Development",
+      "tags": [
+        "python",
+        "api"
+      ],
+      "job_type": "full_time",
+      "publication_date": "2026-11-30T09:00:00",
+      "candidate_required_location": "Europe",
+      "salary": "€50k - €60k",
+      "description": "<p>Build <b>workflow automation</b> with n8n and Python. Connect REST APIs, write SQL, run small ETL jobs and own customer-facing rollouts. 2+ years of experience.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900002,
+      "url": "https://example.com/remotive/2",
+      "title": "Integration Engineer (Remote)",
+      "company_name": "Fabrikam Health",
+      "category": "Software Development",
+      "tags": [
+        "integration"
+      ],
+      "job_type": "full_time",
+      "publication_date": "2026-11-28T12:00:00",
+      "candidate_required_location": "EMEA",
+      "salary": "",
+      "description": "<p>Design APIs and data pipelines between hospital systems. Python, Docker, SQL. Customer-facing role with travel twice a year.</p>"
+    }
+  },
+  {
+    "source": "weworkremotely",
+    "raw": {
+      "title": "Contoso Retail: Solutions Engineer",
+      "link": "https://example.com/wwr/3",
+      "guid": "https://example.com/wwr/3",
+      "isoDate": "2026-11-29T08:00:00Z",
+      "region": "Anywhere in the World",
+      "content": "<p>Help customers adopt our API. Python scripting, Zapier and n8n workflows, LLM features.</p>"
+    }
+  },
+  {
+    "source": "weworkremotely",
+    "raw": {
+      "title": "Northwind Logistics: Workflow Automation Engineer",
+      "link": "https://example.com/wwr/4",
+      "guid": "https://example.com/wwr/4",
+      "isoDate": "2026-11-30T10:00:00Z",
+      "region": "Europe Only",
+      "content": "<p>Same role, cross-posted on another board.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900005,
+      "url": "https://example.com/remotive/5",
+      "title": "Senior Staff Data Engineer",
+      "company_name": "Tailspin Analytics",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-11-30T07:00:00",
+      "candidate_required_location": "Worldwide",
+      "salary": "",
+      "description": "<p>Lead our data platform. 10+ years of experience with Spark.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900006,
+      "url": "https://example.com/remotive/6",
+      "title": "Data Engineer",
+      "company_name": "Wide World Media",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-11-29T15:00:00",
+      "candidate_required_location": "USA Only",
+      "salary": "",
+      "description": "<p>ETL and SQL for our ad platform. Python, Airflow.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900007,
+      "url": "https://example.com/remotive/7",
+      "title": "Sales Automation Developer",
+      "company_name": "Litware Leads",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-11-27T11:00:00",
+      "candidate_required_location": "Worldwide",
+      "salary": "",
+      "description": "<p>Commission only. Build Zapier automations for our clients.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900008,
+      "url": "https://example.com/remotive/8",
+      "title": "Backend Developer",
+      "company_name": "Proseware",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-11-26T09:00:00",
+      "candidate_required_location": "Worldwide",
+      "salary": "",
+      "description": "<p>Go microservices and Kubernetes. Requires at least 7 years of backend experience.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900009,
+      "url": "https://example.com/remotive/9",
+      "title": "Data Engineer",
+      "company_name": "Adventure Works",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-10-20T09:00:00",
+      "candidate_required_location": "Europe",
+      "salary": "",
+      "description": "<p>Data pipelines in Python and SQL. ETL on a modern stack.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900010,
+      "url": "https://example.com/remotive/10",
+      "title": "Junior Data Analyst",
+      "company_name": "Margie's Travel",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-11-30T16:00:00",
+      "candidate_required_location": "Italy",
+      "salary": "$28,000 - $32,000",
+      "description": "<p>Dashboards and SQL reporting. Python is a plus.</p>"
+    }
+  },
+  {
+    "source": "weworkremotely",
+    "raw": {
+      "title": "Blue Harbor Labs: Frontend Engineer",
+      "link": "https://example.com/wwr/11",
+      "guid": "https://example.com/wwr/11",
+      "isoDate": "2026-11-30T06:00:00Z",
+      "region": "",
+      "content": "<p>React and TypeScript, design systems.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900012,
+      "url": "https://example.com/remotive/12",
+      "title": "AI Integration Engineer",
+      "company_name": "Trey Research",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-12-01T06:00:00",
+      "candidate_required_location": "",
+      "salary": "",
+      "description": "<p>Wire LLM features into customer workflows through APIs. Python, n8n, Docker. 3-5 years of experience.</p>"
+    }
+  },
+  {
+    "source": "remotive",
+    "raw": {
+      "id": 900013,
+      "url": "https://example.com/remotive/13",
+      "title": "Marketing Intern",
+      "company_name": "Coho Winery",
+      "category": "Software Development",
+      "tags": [],
+      "job_type": "full_time",
+      "publication_date": "2026-11-30T09:00:00",
+      "candidate_required_location": "Europe",
+      "salary": "",
+      "description": "<p>Social media and newsletters.</p>"
+    }
+  }
+]

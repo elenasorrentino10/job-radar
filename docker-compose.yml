@@ -1,0 +1,43 @@
+# job-radar: n8n (self-hosted, Community Edition) + radar-core (Python).
+# Start with: docker compose up -d   then open http://localhost:5678
+services:
+  radar-core:
+    build: .
+    environment:
+      JOB_RADAR_PROFILE: ${JOB_RADAR_PROFILE:-/app/config/profile.example.toml}
+      JOB_RADAR_TODAY: ${JOB_RADAR_TODAY:-}
+    volumes:
+      - radar-var:/app/var
+      - ./config:/app/config:ro
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      retries: 10
+
+  n8n:
+    image: n8nio/n8n:2.48.8
+    depends_on:
+      radar-core:
+        condition: service_healthy
+    environment:
+      RADAR_CORE_URL: http://radar-core:8000
+      DIGEST_EMAIL_TO: ${DIGEST_EMAIL_TO:-}
+      DIGEST_EMAIL_FROM: ${DIGEST_EMAIL_FROM:-}
+      SLACK_WEBHOOK_URL: ${SLACK_WEBHOOK_URL:-}
+      # The workflow reads the variables above with $env.
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: "false"
+      GENERIC_TIMEZONE: ${TZ:-Europe/Rome}
+      TZ: ${TZ:-Europe/Rome}
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_PERSONALIZATION_ENABLED: "false"
+    ports:
+      - "5678:5678"
+    volumes:
+      - n8n-data:/home/node/.n8n
+      - ./workflows:/workflows:ro
+
+volumes:
+  radar-var:
+  n8n-data:
