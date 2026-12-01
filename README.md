@@ -131,6 +131,7 @@ Same layout in both repos: `workflows/` holds the n8n JSON templates, `src/` the
 
 v0.1 stays small on purpose: six criteria that can be read straight from a posting. Ideas for later, none of them built yet:
 
+- **A small web interface (planned for v0.2).** One page served by radar-core: sliders for the six weights with the ranking updating live, a table you can sort and filter by source, score and location, the score breakdown for each posting, and a status per posting (to review, applied, skipped) saved only in your own browser. No more editing a text file to tune the profile.
 - **Your own criteria, read by an LLM.** Things like time off, flexibility or career growth are rarely stated in a fixed way, so keywords miss them. An LLM would read only the postings that already passed the rules and fill the criteria you define, quoting the sentence it relied on. When a posting doesn't say, it answers "unknown" instead of guessing. The rule-based score stays as it is, and the LLM's view is shown next to it.
 - **Company context, with sources.** An optional step could look up public information about the company and show it with links, as context rather than as part of the score.
 - **More sources** that offer an open API or feed.
