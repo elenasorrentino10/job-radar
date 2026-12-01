@@ -1,5 +1,6 @@
 up:
 	docker compose up -d --build
+	@echo "waiting for n8n..."; for i in $$(seq 1 60); do curl -fs http://localhost:5678/healthz/readiness >/dev/null && break; sleep 2; done
 	docker compose exec n8n n8n import:workflow --separate --input=/workflows
 	@echo "n8n: http://localhost:5678   latest digest: http://localhost:8000"
 

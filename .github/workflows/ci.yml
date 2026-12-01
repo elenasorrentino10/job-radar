@@ -32,10 +32,12 @@ jobs:
         run: docker compose up -d --build --wait
         env:
           JOB_RADAR_TODAY: "2026-12-01"
-      - name: Wait for n8n
+      - name: Wait for n8n (database migrations done)
         run: |
+          # /healthz answers as soon as the server starts; /healthz/readiness only after the
+          # migrations, so the import below doesn't race n8n on the same SQLite file.
           for i in $(seq 1 60); do
-            curl -fs http://localhost:5678/healthz && exit 0
+            curl -fs http://localhost:5678/healthz/readiness && exit 0
             sleep 2
           done
           docker compose logs n8n; exit 1

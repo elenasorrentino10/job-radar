@@ -10,7 +10,7 @@ You need [Docker Desktop](https://www.docker.com/products/docker-desktop/). Then
 make up
 ```
 
-No `make`? Run `docker compose up -d --build`, then `docker compose exec n8n n8n import:workflow --separate --input=/workflows`.
+No `make`? Run `docker compose up -d --build`, wait until `http://localhost:5678` opens, then run `docker compose exec n8n n8n import:workflow --separate --input=/workflows`.
 
 Open `http://localhost:5678` and create the owner account. It lives only on your computer.
 
