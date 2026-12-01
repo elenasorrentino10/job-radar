@@ -125,16 +125,31 @@ Same layout in both repos: `workflows/` holds the n8n JSON templates, `src/` the
 - **Keyword rules, no LLM.** "Python" in "no Python needed" still counts as a match.
 - **Salary is read as written.** No currency conversion, and hourly or monthly figures are ignored.
 - **No application tracking.** The digest helps you choose; where you applied stays with you.
+- **No import of your own postings.** Only the two sources above, for now.
 - **Local use.** radar-core has no login. Don't expose ports 8000 or 5678 to the internet.
 
 ## Next
 
-v0.1 stays small on purpose: six criteria that can be read straight from a posting. Ideas for later, none of them built yet:
+v0.1 stays small on purpose: six criteria that can be read straight from a posting. None of the items below is built yet.
 
-- **A small web interface (planned for v0.2).** One page served by radar-core: sliders for the six weights with the ranking updating live, a table you can sort and filter by source, score and location, the score breakdown for each posting, and a status per posting (to review, applied, skipped) saved only in your own browser. No more editing a text file to tune the profile.
+**v0.2: fewer limits, a real interface**
+
+- **Bring your own postings.** Import a CSV or JSON file (title, company, location, link, description, salary) of postings you collected yourself, from any site, and score them with the same rules. From an n8n upload form, from the command line, or from the web page.
+- **Salaries you can compare.** Convert every currency to one, with the daily reference rates the European Central Bank publishes for free. Turn hourly and monthly figures into yearly ones, with the hours per year set in your profile.
+- **Fewer false matches.** A skill preceded by "no", "not required" or "not needed" stops counting as a match.
+- **A small web interface.** One page served by radar-core: sliders for the six weights with the ranking updating live, a table you can sort and filter by source, score and location, the score breakdown for each posting, and a status per posting (to review, applied, interview, offer, skipped) saved only in your own browser. No more editing a text file to tune the profile.
+- **Skill gaps.** Which skills come up most often in the postings that score well for you, and are missing from your profile: what to learn next.
+
+**Later**
+
+- **Chance of being picked.** Next to "how much I want this job", a second score for "how well I fit what they ask".
+- **Several profiles.** For example "AI engineer" and "data analyst": each posting shows which profile, and so which CV, fits it best.
+- **Net pay where you'd live.** You fill a small table per city (tax rate, monthly cost of living) and the radar compares what is left. Real tax rules change too often to compute for every country.
 - **Your own criteria, read by an LLM.** Things like time off, flexibility or career growth are rarely stated in a fixed way, so keywords miss them. An LLM would read only the postings that already passed the rules and fill the criteria you define, quoting the sentence it relied on. When a posting doesn't say, it answers "unknown" instead of guessing. The rule-based score stays as it is, and the LLM's view is shown next to it.
 - **Company context, with sources.** An optional step could look up public information about the company and show it with links, as context rather than as part of the score.
 - **More sources** that offer an open API or feed.
+
+Out of scope on purpose: legal advice on work permits or tax residency for remote work. It depends on each person and changes often.
 
 ## License
 
