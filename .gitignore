@@ -9,4 +9,4 @@ var/
 n8n-data/
 # your own profile stays on your machine
 config/profile.toml
-digest.*
+/digest.*
